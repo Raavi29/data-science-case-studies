@@ -9,7 +9,7 @@ Runs on a synthetic Pima-style dataset (see _synthetic.py). To use the real
 Kaggle "Pima Indians Diabetes" CSV, replace `diabetes()` with
 `pd.read_csv("diabetes.csv")`.
 
-Run:  python data-science/case_studies/knn_diabetes.py
+Run:  python case_studies/knn_diabetes.py
 """
 
 from __future__ import annotations

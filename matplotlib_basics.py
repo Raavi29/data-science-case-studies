@@ -6,7 +6,7 @@ Covers: line plot, bar graph, pie chart (with one slice exploded), histogram.
 Uses a non-interactive backend so it runs on a headless machine and saves each
 figure to the outputs/ folder as a PNG.
 
-Run:  python data-science/matplotlib_basics.py
+Run:  python matplotlib_basics.py
 """
 
 import os

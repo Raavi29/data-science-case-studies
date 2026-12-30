@@ -9,7 +9,7 @@ an exponential distribution, and the Central Limit Theorem.
 The numeric functions return numbers (no printing) so they can be tested.
 The figures (exponential PDF, CLT) are saved to outputs/ when run as a script.
 
-Run:  python data-science/probability_simulations.py
+Run:  python probability_simulations.py
 """
 
 from __future__ import annotations

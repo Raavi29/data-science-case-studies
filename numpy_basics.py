@@ -5,7 +5,7 @@ NumPy basics  -- Data Science assignment 2, part 1
 Covers: 1D array stats, boolean indexing, 2D arrays & transpose, row/column
 sums, element-wise ops, dot product, reshape & slicing.
 
-Run:  python data-science/numpy_basics.py
+Run:  python numpy_basics.py
 """
 
 import numpy as np

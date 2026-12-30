@@ -5,7 +5,7 @@ Pandas basics  -- Data Science assignment 2, part 2
 Covers: building a DataFrame, head(), describe(), group filtering, adding a
 column, boolean filtering, groupby averages, sorting, saving to CSV.
 
-Run:  python data-science/pandas_basics.py
+Run:  python pandas_basics.py
 Writes: outputs/employees_sorted.csv
 """
 

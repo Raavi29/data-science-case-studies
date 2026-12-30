@@ -9,7 +9,7 @@ Runs on a synthetic Titanic-style dataset. To use the real Kaggle "Titanic"
 train.csv, replace `titanic()` with `pd.read_csv("train.csv")` and keep the same
 feature columns.
 
-Run:  python data-science/case_studies/naive_bayes_titanic.py
+Run:  python case_studies/naive_bayes_titanic.py
 """
 
 from __future__ import annotations

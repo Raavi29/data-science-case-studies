@@ -1,7 +1,7 @@
 """
 Synthetic dataset generators for the case studies.
 
-The Tutedude briefs point to Kaggle datasets (Pima diabetes, Titanic, a sales
+The course points to Kaggle datasets (Pima diabetes, Titanic, a sales
 dataset, Heart Disease UCI). So the repo runs end-to-end without a download,
 each case study builds a *synthetic* dataset with the same shape and column
 names, using a fixed seed so results are reproducible.

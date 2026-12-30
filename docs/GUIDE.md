@@ -1,12 +1,15 @@
 # Data Science — study guide
 
+The longer study notes for this project. Commands run from the top folder of the repo.
+
+
 Seven assignments. The first three teach the core Python data tools; the next
 builds probability intuition through simulation; the last four are end-to-end
 machine-learning case studies.
 
 ## Setup
 ```
-pip install -r data-science/requirements.txt
+pip install -r requirements.txt
 ```
 Everything runs offline. The case studies use **synthetic datasets** (in
 `case_studies/_synthetic.py`) that match the shape of the real Kaggle datasets,
@@ -15,13 +18,13 @@ CSV — the pipeline around it doesn't change.
 
 ## Run / test
 ```
-python data-science/numpy_basics.py
-python data-science/pandas_basics.py
-python data-science/matplotlib_basics.py      # writes PNGs to outputs/
-python data-science/probability_simulations.py
-python data-science/case_studies/knn_diabetes.py
+python numpy_basics.py
+python pandas_basics.py
+python matplotlib_basics.py      # writes PNGs to outputs/
+python probability_simulations.py
+python case_studies/knn_diabetes.py
 # ... and the other case studies
-pytest data-science/tests                      # 12 tests, all pass
+pytest tests                      # 12 tests, all pass
 ```
 
 ## The assignments
@@ -50,10 +53,3 @@ far apart but are one day apart in time. Encoding the cycle as sine/cosine
 (Fourier terms) fixes that and is why the R² jumps from negative to ~0.81. This
 is the single most useful trick in the whole course — compare the two feature
 sets in `sales_forecasting.py` to see it.
-
-## On the submission format
-Tutedude asks for `.ipynb` notebooks / Colab links. These are `.py` scripts so
-they can be tested and version-controlled, but each maps 1:1 to a notebook:
-paste a script's blocks into cells, add a markdown cell explaining each step in
-your own words, and run. I did **not** submit anything or create Colab links in
-your name.

@@ -10,7 +10,7 @@ Runs on a synthetic daily-sales series with trend + weekly/yearly seasonality.
 To use a real Kaggle sales dataset, replace `sales()` with your `read_csv` and
 point `date`/`sales` at the right columns.
 
-Run:  python data-science/case_studies/sales_forecasting.py
+Run:  python case_studies/sales_forecasting.py
 """
 
 from __future__ import annotations

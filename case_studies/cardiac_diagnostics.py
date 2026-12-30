@@ -9,7 +9,7 @@ matrix, precision, recall, F1.
 Runs on a synthetic Heart-Disease-UCI-style dataset. To use the real Kaggle
 "Heart Disease UCI" CSV, replace `heart()` with `pd.read_csv("heart.csv")`.
 
-Run:  python data-science/case_studies/cardiac_diagnostics.py
+Run:  python case_studies/cardiac_diagnostics.py
 """
 
 from __future__ import annotations
